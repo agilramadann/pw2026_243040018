@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(16, 185, 129, 0.08), transparent 26rem),
+    #f7faf8;
+  color: #10251c;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
