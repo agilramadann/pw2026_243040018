@@ -98,8 +98,8 @@ function App() {
         </div>
         <div className="profile-card">
           <KartuProfil
-            nama="Azriel Mulqie Hakim"
-            npm="243040016"
+            nama="Agil Ramadhan"
+            npm="243040018"
             kelas="E"
             status="Aktif"
             fotoUrl="https://via.placeholder.com/80"
